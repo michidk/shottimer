@@ -867,7 +867,7 @@ requires-dist = [
     { name = "numpy", specifier = "==2.5.5" },
     { name = "pillow", specifier = "==13.0.0" },
     { name = "pyrender", specifier = "==0.1.45" },
-    { name = "trimesh", specifier = "==5.2.2" },
+    { name = "trimesh", specifier = "==5.2.3" },
 ]
 
 [[package]]
@@ -968,14 +968,14 @@ wheels = [
 
 [[package]]
 name = "trimesh"
-version = "5.2.2"
+version = "5.2.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/98/38/e6dfd38aec853a6699a1fd765c68d47fdacdb562761d80a5dd0cef85f6d1/trimesh-5.2.2.tar.gz", hash = "sha256:720b37ba1c72617c96fa1906cfd8beccd7abab808dbd63799d8600a0e95a891a", size = 894423, upload-time = "2026-11-22T02:23:11.48Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/38/5c/a44a056dfad83e735762fb8b3dcb1975a79999128669d5302ce983cd956a/trimesh-5.2.3.tar.gz", hash = "sha256:62261e77e19a89014be4c1a68069a062a7ecabb07ce6c7526040f52453a2c827", size = 900891, upload-time = "2026-12-09T05:26:30.298Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/65/6a/b762dba087a749a45db73b0dde30c00661f9181dbe3ca4cba1cab28fcdae/trimesh-5.2.2-py3-none-any.whl", hash = "sha256:579ab2cf8e4eef32d15b2915843f16dac87c8142530c833309c28c3e54dee7c9", size = 755355, upload-time = "2026-11-22T02:23:09.474Z" },
+    { url = "https://files.pythonhosted.org/packages/a2/cc/a979e394376962d5e9185235b33501f2ab0602f741ab47b7d16e2be3f505/trimesh-5.2.3-py3-none-any.whl", hash = "sha256:363a1a7d51f4d1ba264c2b867c2316e06251031864832dd25781abbd6ffd984d", size = 757631, upload-time = "2026-12-09T05:26:28.048Z" },
 ]
 
 [[package]]
