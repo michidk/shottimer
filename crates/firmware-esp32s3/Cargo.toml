@@ -15,7 +15,7 @@ shottimer-core = { workspace = true, features = ["board-esp32s3"] }
 shottimer-app.workspace = true
 embedded-hal.workspace = true
 esp-hal = { version = "1.2.2", features = ["esp32s3", "unstable"] }
-esp-bootloader-esp-idf = { version = "0.6.0", features = ["esp32s3"] }
+esp-bootloader-esp-idf = { version = "0.7.0", features = ["esp32s3"] }
 panic-halt = "1.0.0"
 portable-atomic = { version = "1.15.0", features = ["critical-section"] }
 
